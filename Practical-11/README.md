@@ -3,7 +3,7 @@
 > **Student Name:** Salim Ansari | **PRN:** 24070521005 | **Batch:** A1
 
 ## 📌 Description
-A YACC & LEX program to check the syntactic validity of C-style variable declarations (e.g., `int a9t;`, `char sans_gorle;`, `float a,b,c,d;`, `int a,b,d5;`) supporting standard data types (`int`, `char`, `float`, `double`), single or comma-separated identifier lists, and semicolon statement termination.
+A YACC & LEX program to check the syntactic validity of C-style variable declarations (e.g., `int a9t;`, `char salim_ansari;`, `float a,b,c,d;`, `int a,b,d5;`) supporting standard data types (`int`, `char`, `float`, `double`), single or comma-separated identifier lists, and semicolon statement termination.
 
 ## 📁 Source Files
 - [`variable.l`](./variable.l) - Lexical analyzer specification

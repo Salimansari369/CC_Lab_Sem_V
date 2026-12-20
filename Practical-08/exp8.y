@@ -23,8 +23,8 @@ expr: NUMBER          { $$ = $1; }
     | expr expr '+'   { $$ = $1 + $2; }
     | expr expr '-'   { $$ = $1 - $2; }
     | expr expr '*'   { $$ = $1 * $2; }
-    | expr expr '/'   { $$ = $1 / $2; }
-    | expr expr '%'   { $$ = $1 % $2; }
+    | expr expr '/'   { if ($2 == 0) { yyerror("Division by zero"); } else { $$ = $1 / $2; } }
+    | expr expr '%'   { if ($2 == 0) { yyerror("Modulo by zero"); } else { $$ = $1 % $2; } }
     | expr expr '^'   { $$ = (int)pow($1, $2); }
     ;
 

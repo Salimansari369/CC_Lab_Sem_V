@@ -25,8 +25,8 @@ E : E '+' E   { $$ = $1 + $3;
                 printf("t%d = %d - %d\n", t, $1, $3); t++; }
   | E '*' E   { $$ = $1 * $3;
                 printf("t%d = %d * %d\n", t, $1, $3); t++; }
-  | E '/' E   { $$ = $1 / $3;
-                printf("t%d = %d / %d\n", t, $1, $3); t++; }
+  | E '/' E   { if ($3 == 0) { yyerror("Division by zero"); $$ = 0; }
+                else { $$ = $1 / $3; printf("t%d = %d / %d\n", t, $1, $3); t++; } }
   | NUM       { $$ = $1; }
   | ID        { $$ = $1; }
   ;

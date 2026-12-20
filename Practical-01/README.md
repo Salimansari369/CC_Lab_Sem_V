@@ -12,7 +12,7 @@ Demonstrates basic Lex pattern matching (recognizing strings like `hello`) and c
 ## 🚀 How to Run
 ```bash
 # 1. Generate C scanner with Flex
-flex 1.1_basic_lex.l
+flex 1.1_basic_lex.l      # or: flex 1.2_count_comments.l
 
 # 2. Compile with GCC
 gcc lex.yy.c -o out

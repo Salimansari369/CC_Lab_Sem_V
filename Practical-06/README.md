@@ -12,7 +12,7 @@ Lex programs to convert Decimal numbers to Hexadecimal format and Hexadecimal nu
 ## 🚀 How to Run
 ```bash
 # 1. Generate C scanner with Flex
-flex decimal_to_hexadecimal.l
+flex decimal_to_hexadecimal.l      # or: flex hexadecimal_to_decimal.l
 
 # 2. Compile with GCC
 gcc lex.yy.c -o out
